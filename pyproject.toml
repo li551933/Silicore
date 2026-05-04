@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chipforge"
+version = "0.1.1"
+description = "Production-grade Python orchestration core for AI-assisted chip design, verification, and signoff."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "ChipForge Team" }]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn[standard]>=0.27"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+chipforge = "chipforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

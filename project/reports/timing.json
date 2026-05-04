@@ -1,0 +1,5 @@
+{
+  "critical_path": ["a_reg", "alu_add", "y_reg"],
+  "worst_slack_ns": 0.12
+}
+
