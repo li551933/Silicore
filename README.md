@@ -16,6 +16,7 @@ This repository currently provides a production-oriented foundation:
 ## Quick Start
 
 中文安装启动说明见 [docs/install_start_zh.md](docs/install_start_zh.md)。
+完整项目教程见 [docs/chipforge_full_tutorial_zh.md](docs/chipforge_full_tutorial_zh.md)。
 
 ```powershell
 python -m unittest discover -s tests
